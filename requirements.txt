@@ -1,0 +1,7 @@
+langchain
+langgraph
+langchain-openai
+tavily-python
+slack-sdk
+python-dotenv
+pydantic
